@@ -1,3 +1,7 @@
+> **Archived:** POC clean up
+>
+> This repository is archived and no longer maintained. It is kept for reference only.
+
 # Enron Graph - Cognitive Backbone POC
 
 Full disclosure: this code base is mostly (99%) AI generated, using [spec-kit](https://github.com/github/spec-kit) and Claude Sonnet 4.5.
